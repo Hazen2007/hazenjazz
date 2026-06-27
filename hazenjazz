@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hazen Wang | Jazz Guitarist</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial, Helvetica, sans-serif;
+            background:#111;
+            color:white;
+            line-height:1.7;
+        }
+
+        header{
+            background:#1b1b1b;
+            text-align:center;
+            padding:80px 20px;
+        }
+
+        h1{
+            font-size:52px;
+            margin-bottom:10px;
+        }
+
+        h2{
+            color:#d8b46b;
+            margin-top:50px;
+        }
+
+        .subtitle{
+            color:#bbb;
+            font-size:22px;
+        }
+
+        .container{
+            width:80%;
+            max-width:900px;
+            margin:auto;
+            padding:40px 0;
+        }
+
+        p{
+            color:#ddd;
+            font-size:18px;
+        }
+
+        .contact{
+            margin-top:40px;
+            padding:20px;
+            border-top:1px solid #333;
+        }
+
+        a{
+            color:#d8b46b;
+            text-decoration:none;
+        }
+
+        footer{
+            text-align:center;
+            color:#777;
+            padding:30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Hazen Wang</h1>
+
+<div class="subtitle">
+Jazz Guitarist | Composer
+</div>
+
+</header>
+
+<div class="container">
+
+<h2>Biography</h2>
+
+<p>
+Hazen Wang is a jazz guitarist and composer from Xi'an, Shaanxi, China. He is currently pursuing a Bachelor of Music in Jazz Studies at the University of South Carolina.
+</p>
+
+<p>
+He began playing guitar at the age of ten and has continued developing his musicianship through dedicated practice, performance, and collaboration. His studies focus on jazz improvisation, harmony, rhythm, and ensemble performance.
+</p>
+
+<p>
+His musical development has been influenced by jazz guitarist Zhang Boyuan and by artists including Wes Montgomery, Joe Pass, Jim Hall, Grant Green, George Benson, Pat Metheny, and John Scofield.
+</p>
+
+<p>
+In 2025, he continued his musical education in the United States and previously studied Music Production at Musicians Institute in California for one semester.
+</p>
+
+<p>
+Looking ahead, Wang plans to pursue graduate studies in Jazz Performance while continuing to develop as a performer, composer, and educator.
+</p>
+
+<h2>Contact</h2>
+
+<div class="contact">
+
+<p>Email:
+<a href="mailto:haozhen@email.sc.edu">
+haozhen@email.sc.edu
+</a>
+</p>
+
+<p>Phone:
+<a href="tel:+18034660542">
++1 (803) 466-0542
+</a>
+</p>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 Hazen Wang
+
+</footer>
+
+</body>
+</html>
